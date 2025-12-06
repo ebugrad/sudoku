@@ -1,0 +1,20 @@
+---
+
+```text
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE settings
+.idea/
+.vscode/
+*.swp
+
+# Environment
+.env
+venv/
+env/
+
+# Text files
+*.txt
